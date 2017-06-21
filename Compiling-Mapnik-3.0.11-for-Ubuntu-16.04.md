@@ -28,6 +28,6 @@
 * sudo scons install
  
 Based on:
-https://github.com/mapnik/mapnik/wiki/UbuntuInstallation
-https://github.com/mapnik/mapnik/wiki/UsingScons
+* https://github.com/mapnik/mapnik/wiki/UbuntuInstallation
+* https://github.com/mapnik/mapnik/wiki/UsingScons
  
